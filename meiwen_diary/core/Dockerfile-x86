@@ -1,0 +1,15 @@
+FROM swr.cn-north-4.myhuaweicloud.com/swr-devadv/cangjie:1.0.1-0
+WORKDIR /app
+EXPOSE 18081
+
+ENV CANGJIE_HOME="/root/cangjie"
+ENV PATH="/root/cangjie/bin:/root/cangjie/tools/bin:/root/.cipm/bin:$PATH"
+ENV CANGJIE_STDX_PATH="/root/stdx"
+ENV LD_LIBRARY_PATH="/root/cangjie/runtime/lib/linux_x86_64_llvm:/root/cangjie/tools/lib:${CANGJIE_STDX_PATH}/linux_x86_64_llvm/dynamic/stdx"
+
+COPY . .
+WORKDIR core/
+RUN cjpm update
+RUN cjpm build
+
+ENTRYPOINT ["/app/core/target/release/bin/main"]

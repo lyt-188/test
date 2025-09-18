@@ -1,0 +1,5 @@
+version = 0
+
+[requires]
+  tea = {git = "https://gitcode.com/yishengTH/tea.git", commitId = "c5b48bada3a90f4c0fcd4d4a03acae737e9e5dd8", branch = "cj-1.0.0-no-warnings"}
+  seedhttp = {git = "https://gitcode.com/yishengTH/SeedHTTP", commitId = "d5f84f7d64b4d71b4a53325af59ce147ff8afbd7", branch = "cj-1.0.0-no-warnings", output-type = "static"}

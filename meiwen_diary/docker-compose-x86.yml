@@ -1,0 +1,23 @@
+name: meiwen-diary
+
+
+services:
+  meiwen-core:
+    image: meiwen-core
+    pull_policy: never
+    build: 
+      context: .
+      dockerfile: core/Dockerfile-x86   
+    networks:
+      - meiwen-diary-network
+    ports:
+      - "35210:18081"
+
+
+networks:
+  meiwen-diary-network:
+    driver: bridge
+    ipam:
+      driver: default
+      config:
+        - subnet: 192.168.17.0/24

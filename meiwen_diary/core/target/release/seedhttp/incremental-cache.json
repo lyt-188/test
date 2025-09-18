@@ -1,0 +1,38 @@
+{
+  "packageInformation": {
+    "seedhttp.test": {
+      "rootPackageName": "seedhttp",
+      "fileNameHash": "606858191433311154",
+      "timeStamp": 1756947636,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": true
+    },
+    "seedhttp.test.util": {
+      "rootPackageName": "seedhttp",
+      "fileNameHash": "-2964052863250830575",
+      "timeStamp": 1756947636,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "seedhttp.test.server": {
+      "rootPackageName": "seedhttp",
+      "fileNameHash": "5717069409654411007",
+      "timeStamp": 1756947636,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": false
+    },
+    "seedhttp": {
+      "rootPackageName": "seedhttp",
+      "fileNameHash": "-8105797504385859436",
+      "timeStamp": 1756947636,
+      "isBuilt": true,
+      "exeName": "",
+      "hasSubPkgs": true
+    }
+  },
+  "jsonHash": "-4406101865437026127",
+  "rootPackageName": "seedhttp"
+}

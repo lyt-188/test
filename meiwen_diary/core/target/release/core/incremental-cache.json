@@ -1,0 +1,14 @@
+{
+  "packageInformation": {
+    "core": {
+      "rootPackageName": "core",
+      "fileNameHash": "-1426747675389878126",
+      "timeStamp": 1756948380,
+      "isBuilt": true,
+      "exeName": "main",
+      "hasSubPkgs": false
+    }
+  },
+  "jsonHash": "-8684735006340122764",
+  "rootPackageName": "core"
+}
